@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Neelekanta Creations | Websites and apps made to order</title>
+<meta name="claude:search" content="A business website for Neelekanta Creations, where customers order websites and applications. Visitors fill in an order form that opens as a WhatsApp or email message to the developer, or call directly. Dark space design with a moving starfield.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f6f8fc;--card:#fff;--ink:#0f1830;--soft:#55607a;--blue:#2447d8;--on:#fff;--line:#dde3ef;--band:#101c4a;--gold:#ffc22e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0b1022;--card:#141b33;--ink:#eef2fc;--soft:#a9b3cd;--blue:#8da5ff;--on:#0b1022;--line:#29324f;--band:#182456}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0b1022;--card:#141b33;--ink:#eef2fc;--soft:#a9b3cd;--blue:#8da5ff;--on:#0b1022;--line:#29324f;--band:#182456}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 5rem)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 'Plus Jakarta Sans',system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+.wrap{max-width:72rem;margin:auto;padding:0 1.5rem}
+a{color:var(--blue)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:4.25rem}
+header b{font-weight:800;font-size:1.1rem}
+nav{display:flex;gap:1.75rem;align-items:center;font-weight:600;font-size:.95rem}
+nav a{color:var(--soft);text-decoration:none}
+nav a.cta{background:var(--blue);color:var(--on);padding:.5rem 1rem;border-radius:.5rem}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));gap:3.5rem;padding-block:4.5rem;align-items:center}
+h1{font-size:clamp(2.3rem,5.5vw,3.8rem);line-height:1.1;font-weight:800;letter-spacing:-.03em;margin-bottom:1.25rem}
+h2{font-size:1.9rem;line-height:1.2;letter-spacing:-.02em;margin-bottom:2rem}
+h3{font-size:1.1rem;margin-bottom:.4rem}
+p{color:var(--soft);max-width:34rem}
+.hero p{font-size:1.15rem}
+.call{display:inline-block;margin-top:2rem;font-weight:600}
+form{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:2rem;display:grid;gap:1.25rem;box-shadow:0 20px 48px -24px #1c2f7a59}
+form h2{font-size:1.35rem;margin:0}
+fieldset{border:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+legend,label.f{font-weight:600;font-size:.9rem;margin-bottom:.4rem}
+.chip input{position:absolute;opacity:0}
+.chip span{display:block;border:1px solid var(--line);border-radius:.5rem;padding:.5rem 1rem;cursor:pointer}
+.chip input:checked+span{background:var(--blue);border-color:var(--blue);color:var(--on)}
+.chip input:focus-visible+span,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+label.f{display:grid;gap:.4rem}
+input[type=text],textarea{font:inherit;font-weight:400;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:.5rem;padding:.7rem;width:100%}
+.btn{display:block;text-align:center;background:var(--gold);color:#0f1830;font-weight:800;text-decoration:none;padding:.9rem;border-radius:.5rem}
+#mail{text-align:center;font-size:.9rem}
+section{padding-block:4.5rem;border-top:1px solid var(--line)}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem}
+dl div{background:var(--card);border:1px solid var(--line);border-radius:.75rem;padding:1.5rem}
+dt{font-weight:800;margin-bottom:.5rem}
+dd{color:var(--soft)}
+ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:1.5rem;counter-reset:s}
+ol li{counter-increment:s;border-top:3px solid var(--blue);padding-top:1rem}
+ol li::before{content:counter(s);display:block;font-weight:800;font-size:1.5rem;color:var(--blue)}
+#contact{background:var(--band);color:#fff;border:0;border-radius:1rem;padding:3rem 2rem;display:grid;gap:.5rem}
+#contact h2{margin-bottom:1rem}
+#contact a{color:#fff;font-weight:600;font-size:clamp(1rem,4vw,1.35rem);overflow-wrap:anywhere}
+footer{padding-block:2rem;color:var(--soft);font-size:.9rem}
+@media(max-width:40rem){nav a:not(.cta){display:none}.hero{padding-block:2.5rem;gap:2rem}form{padding:1.25rem}section{padding-block:3rem}}
+</style>
+<style>
+:root,:root:not([data-theme="light"]),:root[data-theme="light"],:root[data-theme="dark"]{color-scheme:dark;--bg:#050816;--card:#0f1530e6;--ink:#f1f4ff;--soft:#b5bfdd;--blue:#93a9ff;--on:#050816;--line:#2b355f;--band:#17215ae6}
+html{background:#050816}
+body{background:transparent}
+#space{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 80% 15%,#2a1b66,transparent 55%),radial-gradient(ellipse at 10% 85%,#0b3a66,transparent 50%),#050816}
+input[type=text],textarea{background:#080d22}
+</style>
+</head>
+<body>
+<canvas id="space" aria-hidden="true"></canvas>
+<header><div class="wrap"><b>Neelekanta Creations</b><nav><a href="#services">Services</a><a href="#steps">Process</a><a href="#contact">Contact</a><a class="cta" href="#order">Start an order</a></nav></div></header>
+<div class="wrap">
+<main>
+<div class="hero">
+<div>
+<h1>Your website or app, made to order.</h1>
+<p>Tell us what your business needs and talk directly with the developer who builds it. No middlemen.</p>
+<a class="call" href="tel:+916383377448">Prefer to talk? Call 63833 77448</a>
+</div>
+<form id="order" onsubmit="return false">
+<h2>Start your order</h2>
+<fieldset><legend>What should we build?</legend>
+<label class="chip"><input type="radio" name="type" value="Website" checked><span>Website</span></label>
+<label class="chip"><input type="radio" name="type" value="Mobile app"><span>Mobile app</span></label>
+<label class="chip"><input type="radio" name="type" value="Website and app"><span>Both</span></label>
+</fieldset>
+<label class="f">Your name<input type="text" id="name" autocomplete="name"></label>
+<label class="f">About your idea<textarea id="idea" rows="3" placeholder="For example: a site for my bakery that takes cake orders"></textarea></label>
+<a class="btn" id="wa" target="_blank" rel="noopener">Send order on WhatsApp</a>
+<a id="mail">Or send it by email</a>
+</form>
+</div>
+<section id="services">
+<h2>What you can order</h2>
+<dl>
+<div><dt>Business websites</dt><dd>Pages that show who you are, what you sell and how to reach you.</dd></div>
+<div><dt>Online stores and booking</dt><dd>Let customers order products or reserve a time from their phone.</dd></div>
+<div><dt>Mobile applications</dt><dd>Apps built around the way your customers or staff work.</dd></div>
+<div><dt>Custom web applications</dt><dd>Dashboards, records and tools for your daily operations.</dd></div>
+</dl>
+</section>
+<section id="steps">
+<h2>How to order</h2>
+<ol>
+<li>Send your idea using the form, or call the developer.</li>
+<li>Discuss the features, price and delivery date, and agree on them.</li>
+<li>Review the work as it takes shape and ask for changes.</li>
+<li>Receive your finished website or app.</li>
+</ol>
+</section>
+<section id="contact" class="contact" aria-label="Contact">
+<h2>Talk to the developer</h2>
+<a href="tel:+916383377448">Call 63833 77448</a>
+<a href="https://wa.me/916364527841" target="_blank" rel="noopener">WhatsApp 63645 27841</a>
+<a href="mailto:reddygowtham130407@gmail.com">reddygowtham130407@gmail.com</a>
+</section>
+</main>
+<footer>© 2026 Neelekanta Creations</footer>
+</div>
+<script>
+const f=document.getElementById('order');
+function update(){
+  const t=f.querySelector('[name=type]:checked').value;
+  const n=document.getElementById('name').value.trim();
+  const i=document.getElementById('idea').value.trim();
+  const msg='Hello Neelekanta Creations, I want to order: '+t+(n?'\nName: '+n:'')+(i?'\nDetails: '+i:'');
+  document.getElementById('wa').href='https://wa.me/916364527841?text='+encodeURIComponent(msg);
+  document.getElementById('mail').href='mailto:reddygowtham130407@gmail.com?subject='+encodeURIComponent('New order: '+t)+'&body='+encodeURIComponent(msg);
+}
+f.addEventListener('input',update);
+update();
+</script>
+<script>
+const c=document.getElementById('space'),x=c.getContext('2d');
+const still=matchMedia('(prefers-reduced-motion: reduce)');
+let w,h,stars=[],shot=null,last=0;
+function size(){
+  const d=Math.min(devicePixelRatio||1,2);
+  w=c.clientWidth;h=c.clientHeight;c.width=w*d;c.height=h*d;x.setTransform(d,0,0,d,0,0);
+  stars=Array.from({length:Math.min(260,w*h/4500|0)},()=>({x:Math.random()*w,y:Math.random()*h,z:Math.random()*.9+.1}));
+  draw(0,0);
+}
+function draw(t,dt){
+  x.clearRect(0,0,w,h);
+  for(const s of stars){
+    s.y+=s.z*dt*.025;s.x-=s.z*dt*.008;
+    if(s.y>h)s.y=0;if(s.x<0)s.x=w;
+    x.globalAlpha=.35+.65*s.z*(.75+.25*Math.sin(t/600+s.x));
+    x.fillStyle='#fff';x.beginPath();x.arc(s.x,s.y,s.z*1.6,0,7);x.fill();
+  }
+  if(!shot&&dt&&Math.random()<dt/5000)shot={x:Math.random()*w+w*.3,y:Math.random()*h*.4,l:0};
+  if(shot){
+    shot.l+=dt;shot.x-=dt*.55;shot.y+=dt*.28;
+    x.globalAlpha=Math.max(0,1-shot.l/900);x.strokeStyle='#cfe0ff';x.lineWidth=1.5;
+    x.beginPath();x.moveTo(shot.x,shot.y);x.lineTo(shot.x+90,shot.y-46);x.stroke();
+    if(shot.l>900)shot=null;
+  }
+  x.globalAlpha=1;
+}
+function loop(t){
+  if(!still.matches)draw(t,Math.min(t-last,50));
+  last=t;requestAnimationFrame(loop);
+}
+addEventListener('resize',size);size();requestAnimationFrame(loop);
+</script>
+</body>
+</html>
