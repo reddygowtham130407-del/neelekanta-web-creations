@@ -42,13 +42,50 @@ input[type=text],textarea{font:inherit;font-weight:400;color:var(--ink);backgrou
 .btn{display:block;text-align:center;background:var(--gold);color:#0f1830;font-weight:800;text-decoration:none;padding:.9rem;border-radius:.5rem}
 #mail{text-align:center;font-size:.9rem}
 section{padding-block:4.5rem;border-top:1px solid var(--line)}
-dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem}
-dl div{background:var(--card);border:1px solid var(--line);border-radius:.75rem;padding:1.5rem}
-dt{font-weight:800;margin-bottom:.5rem}
-dd{color:var(--soft)}
-ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:1.5rem;counter-reset:s}
-ol li{counter-increment:s;border-top:3px solid var(--blue);padding-top:1rem}
-ol li::before{content:counter(s);display:block;font-weight:800;font-size:1.5rem;color:var(--blue)}
+.table-frame {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--card);
+}
+.detail-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.detail-table :is(th, td) {
+  padding: 1rem 1.5rem;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.detail-table thead {
+  background: var(--band);
+  color: var(--blue);
+  font-size: .8rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.detail-table tbody tr { border-top: 1px solid var(--line); }
+.detail-table tbody tr:nth-child(even) { background: #93a9ff0a; }
+.detail-table tbody tr:hover { background: #93a9ff18; }
+.detail-table tbody th { font-weight: 800; }
+.detail-table td { color: var(--soft); }
+.services-table tbody th { width: 34%; }
+.step-number {
+  display: inline-block;
+  min-width: 2.25rem;
+  border-radius: .4rem;
+  background: var(--band);
+  color: var(--blue);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.process-table tbody th { width: 18%; }
+@media (max-width: 40rem) {
+  .detail-table :is(th, td) { padding: .85rem .75rem; }
+  .detail-table tbody { font-size: .9rem; }
+  .services-table tbody th { width: 42%; }
+}
 #contact{background:var(--band);color:#fff;border:0;border-radius:1rem;padding:3rem 2rem;display:grid;gap:.5rem}
 #contact h2{margin-bottom:1rem}
 #contact a{color:#fff;font-weight:600;font-size:clamp(1rem,4vw,1.35rem);overflow-wrap:anywhere}
@@ -88,22 +125,32 @@ input[type=text],textarea{background:#080d22}
 </form>
 </div>
 <section id="services">
-<h2>What you can order</h2>
-<dl>
-<div><dt>Business websites</dt><dd>Pages that show who you are, what you sell and how to reach you.</dd></div>
-<div><dt>Online stores and booking</dt><dd>Let customers order products or reserve a time from their phone.</dd></div>
-<div><dt>Mobile applications</dt><dd>Apps built around the way your customers or staff work.</dd></div>
-<div><dt>Custom web applications</dt><dd>Dashboards, records and tools for your daily operations.</dd></div>
-</dl>
+<h2 id="services-title">What you can order</h2>
+<div class="table-frame">
+<table class="detail-table services-table" aria-labelledby="services-title">
+<thead><tr><th scope="col">Service</th><th scope="col">What you get</th></tr></thead>
+<tbody>
+<tr><th scope="row">Business websites</th><td>Pages that show who you are, what you sell and how to reach you.</td></tr>
+<tr><th scope="row">Online stores and booking</th><td>Let customers order products or reserve a time from their phone.</td></tr>
+<tr><th scope="row">Mobile applications</th><td>Apps built around the way your customers or staff work.</td></tr>
+<tr><th scope="row">Custom web applications</th><td>Dashboards, records and tools for your daily operations.</td></tr>
+</tbody>
+</table>
+</div>
 </section>
 <section id="steps">
-<h2>How to order</h2>
-<ol>
-<li>Send your idea using the form, or call the developer.</li>
-<li>Discuss the features, price and delivery date, and agree on them.</li>
-<li>Review the work as it takes shape and ask for changes.</li>
-<li>Receive your finished website or app.</li>
-</ol>
+<h2 id="steps-title">How to order</h2>
+<div class="table-frame">
+<table class="detail-table process-table" aria-labelledby="steps-title">
+<thead><tr><th scope="col">Step</th><th scope="col">What happens</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="step-number">1</span></th><td>Send your idea using the form, or call the developer.</td></tr>
+<tr><th scope="row"><span class="step-number">2</span></th><td>Discuss the features, price and delivery date, and agree on them.</td></tr>
+<tr><th scope="row"><span class="step-number">3</span></th><td>Review the work as it takes shape and ask for changes.</td></tr>
+<tr><th scope="row"><span class="step-number">4</span></th><td>Receive your finished website or app.</td></tr>
+</tbody>
+</table>
+</div>
 </section>
 <section id="contact" class="contact" aria-label="Contact">
 <h2>Talk to the developer</h2>
